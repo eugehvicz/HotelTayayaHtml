@@ -53,7 +53,7 @@ input:focus{
 border-color:#cbb6e3;
 }
 
-.btn-submit{
+.btn-submit, button{
 margin-top:10px;
 padding:12px;
 border:none;
