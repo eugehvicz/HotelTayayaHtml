@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>quarto</title>
+    <link rel="stylesheet" href="./quarto.css">
+  </head>
+  <body>
+      <h1>Reservas quartos </h1>
+
+    <form action="" id="form-quarto">
+      <fieldset>
+        <label for="tipo">Tipo</label>
+        <input type="text" id="tipo" required />
+        <label for="preco">Preço</label>
+        <input type="number" id="preco" />
+        <select name="hotel" id="hotel"></select>
+
+        <button type="submit" class="btn-submit">Enviar</button>
+      </fieldset>
+    </form>
+    <div id="quartos"></div>
+    <script src="quarto.js"></script>
+  </body>
+</html>
